@@ -1,0 +1,8 @@
+<svg width="360" height="500" viewBox="0 0 360 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Лісова пісня">
+  <rect width="360" height="500" rx="24" fill="#E67E22"/>
+  <rect x="28" y="28" width="304" height="444" rx="18" fill="#fffaf2"/>
+  <text x="44" y="170" fill="#1E3A5F" font-size="38" font-family="Georgia, serif">Лісова пісня</text>
+  <text x="58" y="230" fill="#2563EB" font-size="24" font-family="Arial, sans-serif">Леся Українка</text>
+  <circle cx="180" cy="330" r="58" fill="#1E3A5F" opacity="0.12"/>
+  <path d="M130 380C150 320 210 320 230 380" stroke="#1E3A5F" stroke-width="6" fill="none"/>
+</svg>

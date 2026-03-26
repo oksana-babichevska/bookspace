@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Про нас — BookSpace">
+  <title>BookSpace — Про нас</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="BookSpace головна сторінка">
+        <img src="./images/logo.svg" alt="Логотип BookSpace">
+        <span>BookSpace</span>
+      </a>
+      <button class="burger" id="burger-btn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html" class="active">Про нас</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="book.html">Книга дня</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-toggle" type="button">Змінити тему</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <h1>Про проєкт BookSpace</h1>
+      <p>BookSpace — це приклад навчального багатосторінкового сайту, створеного для демонстрації базових можливостей сучасної веброзробки. Проєкт включає головну сторінку, сторінку про нас, каталог, сторінку окремої книги та контакти.</p>
+
+      <h2>Наша місія</h2>
+      <p>Надати користувачам простий та зрозумілий інтерфейс для перегляду книжкового каталогу, а студентам — якісний приклад структури HTML/CSS/JS-проєкту.</p>
+
+      <h2>Основні цілі</h2>
+      <ol>
+        <li>Показати правильну структуру вебпроєкту.</li>
+        <li>Забезпечити адаптивний та читабельний інтерфейс.</li>
+        <li>Продемонструвати роботу з формами, DOM і подіями.</li>
+        <li>Створити основу для майбутнього розширення сайту.</li>
+      </ol>
+
+      <h2>Переваги</h2>
+      <ul>
+        <li>Адаптивний дизайн для мобільних пристроїв і ПК.</li>
+        <li>Єдина стилістика відповідно до брендбуку.</li>
+        <li>Проста навігація та логічна структура сторінок.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BookSpace</h3>
+        <p>Навчальний вебпроєкт книжкового каталогу.</p>
+      </div>
+      <div>
+        <p>Дата: <span id="footer-date"></span></p>
+        <p>&copy; 2026 BookSpace</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

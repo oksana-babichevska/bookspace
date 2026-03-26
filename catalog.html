@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог книг BookSpace">
+  <title>BookSpace — Каталог</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="BookSpace головна сторінка">
+        <img src="./images/logo.svg" alt="Логотип BookSpace">
+        <span>BookSpace</span>
+      </a>
+      <button class="burger" id="burger-btn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="catalog.html" class="active">Каталог</a></li>
+          <li><a href="book.html">Книга дня</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-toggle" type="button">Змінити тему</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Каталог книг</h1>
+      <p>Нижче представлено приклад каталогу з кількома книжковими картками. На сторінці використано сітку CSS Grid, зображення, заголовки, посилання та списки.</p>
+
+      <div class="book-grid">
+        <article class="book-item book-card">
+          <img src="./images/book1.svg" alt="Обкладинка книги Кобзар">
+          <h2>Кобзар</h2>
+          <p><strong>Автор:</strong> Тарас Шевченко</p>
+          <p>Класична збірка поезій, яка займає важливе місце в українській літературі.</p>
+          <a class="btn" href="book.html">Детальніше</a>
+        </article>
+
+        <article class="book-item book-card">
+          <img src="./images/book2.svg" alt="Обкладинка книги Лісова пісня">
+          <h2>Лісова пісня</h2>
+          <p><strong>Автор:</strong> Леся Українка</p>
+          <p>Поетична драма-феєрія про красу природи, мрію та силу почуттів.</p>
+          <a class="btn" href="book.html">Детальніше</a>
+        </article>
+
+        <article class="book-item book-card">
+          <img src="./images/book3.svg" alt="Обкладинка книги Тигролови">
+          <h2>Тигролови</h2>
+          <p><strong>Автор:</strong> Іван Багряний</p>
+          <p>Пригодницький роман про волю, боротьбу та людську гідність.</p>
+          <a class="btn" href="book.html">Детальніше</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BookSpace</h3>
+        <p>Навчальний вебпроєкт книжкового каталогу.</p>
+      </div>
+      <div>
+        <p>Дата: <span id="footer-date"></span></p>
+        <p>&copy; 2026 BookSpace</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

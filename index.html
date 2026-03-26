@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookSpace — сучасний сайт книжкового каталогу для пошуку та перегляду книг.">
+  <title>BookSpace — Головна</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="BookSpace головна сторінка">
+        <img src="./images/logo.svg" alt="Логотип BookSpace">
+        <span>BookSpace</span>
+      </a>
+
+      <button class="burger" id="burger-btn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="book.html">Книга дня</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" id="theme-toggle" type="button">Змінити тему</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Відкрийте світ книг разом із BookSpace</h1>
+          <p>BookSpace — це навчальний вебпроєкт книжкового сайту, де користувач може переглядати каталог, знаходити популярні видання, читати короткі описи та зв’язуватися з адміністрацією через форму.</p>
+          <p>Сайт створений як приклад для лабораторних робіт з HTML, CSS та JavaScript і містить адаптивний дизайн, інтерактивні елементи та клієнтську валідацію форми.</p>
+          <div class="hero-actions">
+            <a class="btn" href="catalog.html">Перейти до каталогу</a>
+            <a class="btn btn-secondary" href="about.html">Дізнатися більше</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="./images/hero-books.svg" alt="Ілюстрація книжкової полиці з книгами">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Чому саме ми</h2>
+        <div class="features-grid">
+          <article class="feature-card book-card">
+            <h3>Зручний каталог</h3>
+            <p>Книги поділені за категоріями, що дозволяє швидко знайти художню, навчальну або дитячу літературу.</p>
+          </article>
+          <article class="feature-card book-card">
+            <h3>Сучасний дизайн</h3>
+            <p>Мінімалістичне оформлення, адаптивна верстка та зручне меню навігації для всіх типів пристроїв.</p>
+          </article>
+          <article class="feature-card book-card">
+            <h3>Легка комунікація</h3>
+            <p>Контактна форма дозволяє швидко поставити запитання щодо книг, наявності чи співпраці.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container">
+        <h2>Популярні категорії</h2>
+        <div class="categories-grid">
+          <article class="category-card">
+            <h3>Художня література</h3>
+            <p>Романи, детективи, класика та сучасна проза.</p>
+          </article>
+          <article class="category-card">
+            <h3>Навчальні книги</h3>
+            <p>Підручники, довідники та література для студентів.</p>
+          </article>
+          <article class="category-card">
+            <h3>Дитячі книги</h3>
+            <p>Яскраві історії, енциклопедії та книги для розвитку.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Переваги BookSpace</h2>
+        <p>Ми прагнемо поєднати зручність користування, зрозумілий інтерфейс та приємне візуальне оформлення. Проєкт легко масштабувати до повноцінного інтернет-магазину з кошиком, пошуком та особистим кабінетом.</p>
+        <button class="btn" id="show-more-btn" type="button">Показати більше</button>
+        <div class="hidden-box" id="hidden-text">
+          <p>У наступних версіях сайту можна реалізувати повноцінну систему авторизації, розширені фільтри каталогу, рейтинг книг, панель адміністратора та інтеграцію з базою даних. Поточна версія вже містить основу для DOM-маніпуляцій, перемикання теми, валідації форм і роботи з localStorage.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BookSpace</h3>
+        <p>Навчальний вебпроєкт книжкового каталогу.</p>
+      </div>
+      <div>
+        <p>Дата: <span id="footer-date"></span></p>
+        <p>&copy; 2026 BookSpace</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

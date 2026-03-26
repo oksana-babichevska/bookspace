@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сторінка окремої книги BookSpace">
+  <title>BookSpace — Книга дня</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="BookSpace головна сторінка">
+        <img src="./images/logo.svg" alt="Логотип BookSpace">
+        <span>BookSpace</span>
+      </a>
+      <button class="burger" id="burger-btn" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="book.html" class="active">Книга дня</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-toggle" type="button">Змінити тему</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container book-detail-grid">
+      <div class="book-cover-card book-card">
+        <img src="./images/book1.svg" alt="Обкладинка книги Кобзар">
+      </div>
+      <article>
+        <h1>Кобзар</h1>
+        <p><strong>Автор:</strong> Тарас Шевченко</p>
+        <p><strong>Жанр:</strong> Поезія, класична література</p>
+        <p><strong>Опис:</strong> «Кобзар» — знакова збірка творів Тараса Шевченка, яка є важливою частиною української культурної спадщини. Вона поєднує глибокі переживання, патріотичні мотиви та яскраву художню образність.</p>
+
+        <h2>Характеристики</h2>
+        <ul>
+          <li>Мова: українська</li>
+          <li>Тип обкладинки: тверда</li>
+          <li>Категорія: класика</li>
+        </ul>
+
+        <a class="btn" href="contacts.html">Замовити або запитати</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>BookSpace</h3>
+        <p>Навчальний вебпроєкт книжкового каталогу.</p>
+      </div>
+      <div>
+        <p>Дата: <span id="footer-date"></span></p>
+        <p>&copy; 2026 BookSpace</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
